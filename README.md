@@ -1,17 +1,15 @@
 # Motor de transcrição
 
-Transforme áudios e vídeos em texto e legendas no seu computador, sem precisar de chave de API.
+**[⬇ Baixar o motor](https://github.com/Jaimelima-code/Motor-Transcricao/archive/refs/heads/main.zip)** · [Ver relatório](motor/Relatorio%201.md)
 
-**[⬇ Baixar o motor em ZIP](https://github.com/Jaimelima-code/Motor-Transcricao/archive/refs/heads/main.zip)** · [Ver relatório](motor/Relatorio%201.md)
+### Windows 10 ou 11 · 64 bits (x64)
 
-## Como usar no Windows
+1. **Extraia o ZIP** e dê dois cliques em **TRANSCREVER.bat**.
+2. Escolha seu áudio ou vídeo. Quando terminar, a pasta abre sozinha.
 
-1. Instale o [Python 3.12 de 64 bits](https://www.python.org/downloads/windows/) e marque **Add python.exe to PATH**.
-2. Extraia o ZIP em `C:\Motor` e abra a pasta **motor** dentro da pasta extraída.
-3. Abra **PREPARAR.bat** e confirme com **S**. Faça isso só na primeira vez, com internet. O modelo ocupa cerca de 3,1 GB.
-4. Abra **INICIAR.bat**, digite **1** e escolha seu áudio ou vídeo.
+Abra o **TXT** para ler o texto ou o **SRT** para usar as legendas.
 
-Use a opção **4** para abrir os resultados. O arquivo **TXT** contém o texto e o **SRT** contém as legendas.
+Na primeira vez, mantenha a internet ligada. O atalho usa [uv](https://github.com/astral-sh/uv) para preparar o Python automaticamente e baixa o modelo de 3,1 GB. Nas próximas vezes, abra o mesmo atalho. A transcrição acontece no seu computador.
 
 <details>
 <summary><b>Uso macOS ou Linux</b></summary>
