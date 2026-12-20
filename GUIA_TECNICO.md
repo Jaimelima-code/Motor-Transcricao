@@ -1,0 +1,1 @@
+Confira a versão completa no pacote de distribuição Motor_Transcricao_Large_V3.zip.
