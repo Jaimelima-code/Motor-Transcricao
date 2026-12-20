@@ -1,0 +1,16 @@
+# Nunca publicar: ambientes, pesos, áudios, bases, resultados e preferências locais
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+motor/modelos/
+motor/dados/
+motor/resultados/
+motor/perfil.json
+motor/vocabulario.txt
+motor/dependencias_instaladas.txt
+*.wav
+*.mp3
+*.m4a
+*.mp4

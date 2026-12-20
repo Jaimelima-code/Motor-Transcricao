@@ -1,0 +1,346 @@
+{
+  "original": {
+    "n": 100,
+    "palavras": 1368,
+    "erros": 181,
+    "substituicoes": 88,
+    "omissoes": 66,
+    "insercoes": 27,
+    "criticas": 9,
+    "acerto": 86.76900584795321,
+    "wer_pct": 13.230994152046783,
+    "cer_pct": 6.37850089039987,
+    "exatas": 35,
+    "media_trechos": 78.75559535725338
+  },
+  "candidata": {
+    "n": 100,
+    "palavras": 1368,
+    "erros": 174,
+    "substituicoes": 83,
+    "omissoes": 66,
+    "insercoes": 25,
+    "criticas": 9,
+    "acerto": 87.28070175438596,
+    "wer_pct": 12.719298245614034,
+    "cer_pct": 6.11947547353084,
+    "exatas": 36,
+    "media_trechos": 79.76154773820576
+  },
+  "delta_pp": 0.5116959064327489,
+  "segundos": 614.08,
+  "releituras": 36,
+  "trocas": 4,
+  "melhoraram": 3,
+  "pioraram": 1,
+  "grupos": {
+    "SP2010": {
+      "original": {
+        "n": 20,
+        "palavras": 144,
+        "erros": 27,
+        "substituicoes": 12,
+        "omissoes": 10,
+        "insercoes": 5,
+        "criticas": 0,
+        "acerto": 81.25,
+        "wer_pct": 18.75,
+        "cer_pct": 11.285266457680251,
+        "exatas": 5,
+        "media_trechos": 68.20845820845821
+      },
+      "candidata": {
+        "n": 20,
+        "palavras": 144,
+        "erros": 25,
+        "substituicoes": 10,
+        "omissoes": 10,
+        "insercoes": 5,
+        "criticas": 0,
+        "acerto": 82.63888888888889,
+        "wer_pct": 17.36111111111111,
+        "cer_pct": 10.658307210031348,
+        "exatas": 6,
+        "media_trechos": 70.11322011322011
+      },
+      "delta_pp": 1.3888888888888857,
+      "segundos": 50.644,
+      "releituras": 14,
+      "trocas": 3,
+      "melhoraram": 2,
+      "pioraram": 1
+    },
+    "C-ORAL-BRASIL I": {
+      "original": {
+        "n": 20,
+        "palavras": 258,
+        "erros": 61,
+        "substituicoes": 29,
+        "omissoes": 26,
+        "insercoes": 6,
+        "criticas": 3,
+        "acerto": 76.35658914728683,
+        "wer_pct": 23.643410852713178,
+        "cer_pct": 12.536443148688047,
+        "exatas": 5,
+        "media_trechos": 73.8383859161807
+      },
+      "candidata": {
+        "n": 20,
+        "palavras": 258,
+        "erros": 61,
+        "substituicoes": 29,
+        "omissoes": 26,
+        "insercoes": 6,
+        "criticas": 3,
+        "acerto": 76.35658914728683,
+        "wer_pct": 23.643410852713178,
+        "cer_pct": 12.536443148688047,
+        "exatas": 5,
+        "media_trechos": 73.8383859161807
+      },
+      "delta_pp": 0.0,
+      "segundos": 92.258,
+      "releituras": 6,
+      "trocas": 0,
+      "melhoraram": 0,
+      "pioraram": 0
+    },
+    "NURC-Recife": {
+      "original": {
+        "n": 20,
+        "palavras": 79,
+        "erros": 30,
+        "substituicoes": 19,
+        "omissoes": 5,
+        "insercoes": 6,
+        "criticas": 1,
+        "acerto": 62.0253164556962,
+        "wer_pct": 37.9746835443038,
+        "cer_pct": 20.42042042042042,
+        "exatas": 9,
+        "media_trechos": 67.46428571428571
+      },
+      "candidata": {
+        "n": 20,
+        "palavras": 79,
+        "erros": 25,
+        "substituicoes": 16,
+        "omissoes": 5,
+        "insercoes": 4,
+        "criticas": 1,
+        "acerto": 68.35443037974683,
+        "wer_pct": 31.645569620253166,
+        "cer_pct": 16.816816816816818,
+        "exatas": 9,
+        "media_trechos": 70.58928571428571
+      },
+      "delta_pp": 6.329113924050631,
+      "segundos": 28.298,
+      "releituras": 16,
+      "trocas": 1,
+      "melhoraram": 1,
+      "pioraram": 0
+    },
+    "TEDx Talks": {
+      "original": {
+        "n": 20,
+        "palavras": 388,
+        "erros": 47,
+        "substituicoes": 15,
+        "omissoes": 25,
+        "insercoes": 7,
+        "criticas": 3,
+        "acerto": 87.88659793814433,
+        "wer_pct": 12.11340206185567,
+        "cer_pct": 5.609616485403549,
+        "exatas": 4,
+        "media_trechos": 87.38811489508083
+      },
+      "candidata": {
+        "n": 20,
+        "palavras": 388,
+        "erros": 47,
+        "substituicoes": 15,
+        "omissoes": 25,
+        "insercoes": 7,
+        "criticas": 3,
+        "acerto": 87.88659793814433,
+        "wer_pct": 12.11340206185567,
+        "cer_pct": 5.609616485403549,
+        "exatas": 4,
+        "media_trechos": 87.38811489508083
+      },
+      "delta_pp": 0.0,
+      "segundos": 169.04,
+      "releituras": 0,
+      "trocas": 0,
+      "melhoraram": 0,
+      "pioraram": 0
+    },
+    "FLEURS": {
+      "original": {
+        "n": 20,
+        "palavras": 499,
+        "erros": 16,
+        "substituicoes": 13,
+        "omissoes": 0,
+        "insercoes": 3,
+        "criticas": 2,
+        "acerto": 96.7935871743487,
+        "wer_pct": 3.2064128256513027,
+        "cer_pct": 1.1111111111111112,
+        "exatas": 12,
+        "media_trechos": 96.87873205226147
+      },
+      "candidata": {
+        "n": 20,
+        "palavras": 499,
+        "erros": 16,
+        "substituicoes": 13,
+        "omissoes": 0,
+        "insercoes": 3,
+        "criticas": 2,
+        "acerto": 96.7935871743487,
+        "wer_pct": 3.2064128256513027,
+        "cer_pct": 1.1111111111111112,
+        "exatas": 12,
+        "media_trechos": 96.87873205226147
+      },
+      "delta_pp": 0.0,
+      "segundos": 273.84,
+      "releituras": 0,
+      "trocas": 0,
+      "melhoraram": 0,
+      "pioraram": 0
+    }
+  },
+  "duracoes": {
+    "2 a 8s": {
+      "original": {
+        "n": 37,
+        "palavras": 480,
+        "erros": 83,
+        "substituicoes": 37,
+        "omissoes": 35,
+        "insercoes": 11,
+        "criticas": 3,
+        "acerto": 82.70833333333333,
+        "wer_pct": 17.291666666666668,
+        "cer_pct": 8.055555555555555,
+        "exatas": 7,
+        "media_trechos": 80.74145750700468
+      },
+      "candidata": {
+        "n": 37,
+        "palavras": 480,
+        "erros": 81,
+        "substituicoes": 35,
+        "omissoes": 35,
+        "insercoes": 11,
+        "criticas": 3,
+        "acerto": 83.125,
+        "wer_pct": 16.875,
+        "cer_pct": 7.87037037037037,
+        "exatas": 8,
+        "media_trechos": 81.77105853660571
+      },
+      "delta_pp": 0.4166666666666714,
+      "segundos": 185.486,
+      "releituras": 10,
+      "trocas": 3,
+      "melhoraram": 2,
+      "pioraram": 1
+    },
+    "<2s": {
+      "original": {
+        "n": 34,
+        "palavras": 132,
+        "erros": 47,
+        "substituicoes": 28,
+        "omissoes": 10,
+        "insercoes": 9,
+        "criticas": 1,
+        "acerto": 64.39393939393939,
+        "wer_pct": 35.60606060606061,
+        "cer_pct": 22.113502935420744,
+        "exatas": 14,
+        "media_trechos": 64.26470588235294
+      },
+      "candidata": {
+        "n": 34,
+        "palavras": 132,
+        "erros": 42,
+        "substituicoes": 25,
+        "omissoes": 10,
+        "insercoes": 7,
+        "criticas": 1,
+        "acerto": 68.18181818181819,
+        "wer_pct": 31.818181818181817,
+        "cer_pct": 19.765166340508806,
+        "exatas": 14,
+        "media_trechos": 66.10294117647058
+      },
+      "delta_pp": 3.787878787878796,
+      "segundos": 44.337,
+      "releituras": 26,
+      "trocas": 1,
+      "melhoraram": 1,
+      "pioraram": 0
+    },
+    ">8s": {
+      "original": {
+        "n": 29,
+        "palavras": 756,
+        "erros": 51,
+        "substituicoes": 23,
+        "omissoes": 21,
+        "insercoes": 7,
+        "criticas": 5,
+        "acerto": 93.25396825396825,
+        "wer_pct": 6.746031746031746,
+        "cer_pct": 3.051911009697661,
+        "exatas": 14,
+        "media_trechos": 93.21122786090224
+      },
+      "candidata": {
+        "n": 29,
+        "palavras": 756,
+        "erros": 51,
+        "substituicoes": 23,
+        "omissoes": 21,
+        "insercoes": 7,
+        "criticas": 5,
+        "acerto": 93.25396825396825,
+        "wer_pct": 6.746031746031746,
+        "cer_pct": 3.051911009697661,
+        "exatas": 14,
+        "media_trechos": 93.21122786090224
+      },
+      "delta_pp": 0.0,
+      "segundos": 384.257,
+      "releituras": 0,
+      "trocas": 0,
+      "melhoraram": 0,
+      "pioraram": 0
+    }
+  },
+  "media_grupos": {
+    "original": 80.86241814309521,
+    "candidata": 82.40601870568311
+  },
+  "faixa95": {
+    "original": [
+      84.10852713178295,
+      89.27259368111683
+    ],
+    "candidata": [
+      84.64849354375897,
+      89.68197879858657
+    ],
+    "delta_pp": [
+      -0.07558578987150416,
+      1.3937282229965158
+    ]
+  }
+}

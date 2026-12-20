@@ -1,0 +1,7 @@
+# Fins de linha corretos em qualquer sistema
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.png binary

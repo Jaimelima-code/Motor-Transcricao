@@ -1,0 +1,101 @@
+﻿id;sha256;grupo;sotaque;estilo;segundos;palavras;caracteres;releitura;troca;erros_original;sub_original;omissoes_original;insercoes_original;erros_car_original;critica_original;erros_candidata;sub_candidata;omissoes_candidata;insercoes_candidata;erros_car_candidata;critica_candidata
+test/sp/43492_sp_.wav;0d3502c31d10ac0491ab2740e9570288db3efe5e95cfcef79f2ecaad30d13e0c;SP2010;São Paulo (cap.);Spontaneous and Read Speech;5.186;15;67;0;0;1;0;1;0;5;0;1;0;1;0;5;0
+test/CORAL/23958_CO_bfammn09.wav;12ba65f34ffc17f88740176d600213d751cd527105d0b8213c6714a48284456c;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;1.527;6;18;0;0;1;1;0;0;3;0;1;1;0;0;3;0
+test/NURC_RE/NURC_RE_EF/NURC_RE_EF_332/142995_nurc_.wav;443c1a8d901021790e9656e301b5bb68944618f219f1efbe467e2f01776be8b5;NURC-Recife;Recife;Prepared Speech;1.546;3;12;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/Ab5xNf5VoEc-0049.wav;d261d934d2f2ec9792f6ef637950dd3f2c2257a02772bba6062d26f1c3632667;TEDx Talks;Misc.;Prepared Speech;6.6;16;73;0;0;2;1;1;0;2;0;2;1;1;0;2;0
+18408342465303459224.wav;35566d1bbc1046df6f77ab590142781318d085aa0c91f0ea3ffdc7d3d29b8356;FLEURS;Não informado;Leitura;17.94;35;187;0;0;1;1;0;0;1;0;1;1;0;0;1;0
+test/sp/47936_sp_.wav;f464956342725bc7db08c09d3d57922e71ff95e044250bb2649131ef37194814;SP2010;São Paulo (cap.);Spontaneous and Read Speech;2.36;7;28;1;0;1;0;0;1;2;0;1;0;0;1;2;0
+test/CORAL/31512_CO_bfammn24.wav;080a29ef1700210f5db8fa2ccf34ed591813f519f77ab4f72339ec92a9244187;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;4.813;9;30;0;0;3;0;3;0;4;0;3;0;3;0;4;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_287/63144_nurc_.wav;fc83ad171a1d15133b76a23f3d1941961c22b548877b4d298530ad213d0bf346;NURC-Recife;Recife;Spontaneous Speech;1.916;8;30;1;1;6;4;0;2;15;0;1;1;0;0;3;0
+test/Ted_part1/AxwfIffqIXo-0067.wav;d0c249b69ac46c37be70a9dda097211a44d48362d196fae32fe152d017a6eb67;TEDx Talks;Misc.;Prepared Speech;9.0;19;107;0;0;3;1;2;0;3;0;3;1;2;0;3;0
+18411264281735210640.wav;c7158121dd7b86181a4afe90bf931cfda8498aa6cc8f2b98445eac2a6f68bf0a;FLEURS;Não informado;Leitura;12.96;25;126;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/48355_sp_.wav;96ec269e2f2d11999819124614f8cfb40f20b6a3e93372356169778a3f288c8e;SP2010;São Paulo (cap.);Spontaneous and Read Speech;1.76;7;29;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/CORAL/18860_CO_bfammn34.wav;4458492adfff1d8d637241f7410581d74281d50fc5cff9b0a7a0ff929a004d7e;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;3.738;13;49;1;0;3;2;1;0;4;0;3;2;1;0;4;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_215/128239_nurc_.wav;b069ab86478ad55039ca7ae9aeaccb48618b04ef98c01efa4dbaff32d4b4ed6e;NURC-Recife;Recife;Spontaneous Speech;0.757;3;5;1;0;1;1;0;0;2;0;1;1;0;0;2;0
+test/Ted_part1/a24A8MyzR2Y-0028.wav;f46bf44985958bb6b1d23d3725273f8ef2b88310ef564116f5f94810775aa868;TEDx Talks;Misc.;Prepared Speech;9.56;16;78;0;0;5;3;1;1;20;1;5;3;1;1;20;1
+1841251606617043736.wav;e1518e3a54f67776007aa03cce4ca42d08ac5f48ae5a6c2506e597fcb4ee3ebe;FLEURS;Não informado;Leitura;14.46;21;116;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/45707_sp_.wav;e11608d5ebd8348569ae97edc9ca77c706fab9d6e55553554a3503309aab0fb1;SP2010;São Paulo (cap.);Spontaneous and Read Speech;0.93;3;11;1;0;2;1;1;0;4;0;2;1;1;0;4;0
+test/CORAL/32695_CO_bfammn16.wav;c5c77b3217f943bca8ac70fb8dc04fe91d6554e60a20baff41b9c97ca296fcc5;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;0.695;2;3;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_215/127680_nurc_.wav;70327393b8345826180924649c260db21f462d8aa6c3a3c70ba58ff91b52bdde;NURC-Recife;Recife;Spontaneous Speech;0.996;2;9;1;0;2;1;0;1;4;0;2;1;0;1;4;0
+test/Ted_part1/A4wi3jmf9uY-0030.wav;4fe2cf00ef0df437fe2a85284f73b5587bb6eab898faf38adedba5252976afdc;TEDx Talks;Misc.;Prepared Speech;7.48;18;90;0;0;2;0;2;0;6;0;2;0;2;0;6;0
+18417134989039418741.wav;ff45cf5fb82b8bc35f30ad3b605003871f13176ec5f40db3aa5239751e6bc925;FLEURS;Não informado;Leitura;18.9;20;125;0;0;1;1;0;0;1;0;1;1;0;0;1;0
+test/sp/45749_sp_.wav;6f2643e1a081db052a9e362211e1d2e8456eda221fd331680f4e4efe55926220;SP2010;São Paulo (cap.);Spontaneous and Read Speech;0.551;1;4;1;0;1;1;0;0;7;0;1;1;0;0;7;0
+test/CORAL/33031_CO_bfammn17.wav;545a1e1d88dc657f9bea360480397c20758f9f977c3598d6e2cf2289923823b7;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;15.439;27;101;0;0;6;3;3;0;8;0;6;3;3;0;8;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_287/62698_nurc_.wav;40dff682025faaa032958ab86442b1ae623c90d1d3785a11b5e338d7881b7d6d;NURC-Recife;Recife;Spontaneous Speech;1.46;5;20;1;0;3;1;2;0;17;1;3;1;2;0;17;1
+test/Ted_part1/aXZ9Cb9ffE8-0116.wav;0181c06a4bb2decdc4a8e0818d6eb79a47d8cfe6bcc26f111b62fb378661e40d;TEDx Talks;Misc.;Prepared Speech;9.44;18;74;0;0;3;1;2;0;6;0;3;1;2;0;6;0
+18433250778041508342.wav;d95eb991cb440b4ce40e5737a562a91803de6b368c77ff423ef7acc5772aaa2a;FLEURS;Não informado;Leitura;9.84;20;84;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/43136_sp_.wav;dc32d15f15a1d021b73dce57f1dc916b0360936f6543127e971b506f3f8ac732;SP2010;São Paulo (cap.);Spontaneous and Read Speech;2.719;6;23;0;0;2;0;2;0;6;0;2;0;2;0;6;0
+test/CORAL/28607_CO_bfammn23.wav;df50649ad8305166ed6a87f1d4451fa425053310192e8ebac9a26ebc1ac21259;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;3.28;12;48;0;0;2;1;1;0;7;0;2;1;1;0;7;0
+test/NURC_RE/NURC_RE_EF/NURC_RE_EF_271/141017_nurc_.wav;96908db67faeb93e43654c37a632ba3c35223da719beb107af01d115c38a3cd0;NURC-Recife;Recife;Prepared Speech;1.87;3;19;0;0;1;1;0;0;1;0;1;1;0;0;1;0
+test/Ted_part1/aai3QcbLetk-0064.wav;0070959cb80ecb683e42f794b7221c0a03191bb95195c2bd6d5e3b6a4529134c;TEDx Talks;Misc.;Prepared Speech;9.12;10;40;0;0;1;1;0;0;2;0;1;1;0;0;2;0
+1872213635037261601.wav;dd282e772025e86e18fd69ff11d7f0abe5757cf188f53ead80706d0791e84acd;FLEURS;Não informado;Leitura;19.14;33;160;0;0;2;2;0;0;3;0;2;2;0;0;3;0
+test/sp/45013_sp_.wav;20c517cbabd1ae9283d1ba5066166d202dd838e7a4fc79fb6eb9fb6b06dfafe7;SP2010;São Paulo (cap.);Spontaneous and Read Speech;1.944;8;30;1;0;4;2;0;2;4;0;4;2;0;2;4;0
+test/CORAL/31406_CO_bfammn24.wav;07d347b55ea6798108d10d7372682075b9de51dc32e335406d65d0ec42afb767;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;11.872;33;160;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/NURC_RE/NURC_RE_DID/NURC_RE_DID_051/242508_nurc_.wav;ef37368ba7ba021cd5df30820feb78a7afd711fa49d2df08b2b34b3ba9599d11;NURC-Recife;Recife;Spontaneous Speech;0.753;1;7;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/a4ZFKFLLORE-0066.wav;349c8eb14363c72fd0617b1656ac2987354c522cfef7a72fae5dae1c09e2610e;TEDx Talks;Misc.;Prepared Speech;7.8;18;93;0;0;2;1;0;1;1;0;2;1;0;1;1;0
+1913129895253371460.wav;ddc4e763b8f22689a944a4075b7fbd118a0965e663a6e23b966c262aece6d893;FLEURS;Não informado;Leitura;17.46;34;152;0;0;1;1;0;0;1;1;1;1;0;0;1;1
+test/sp/46048_sp_.wav;cdb08bc1035871af66200ce461bac7913f147ca9291900f514e947c8001f6668;SP2010;São Paulo (cap.);Spontaneous and Read Speech;4.25;14;64;1;1;2;1;0;1;3;0;3;1;1;1;8;0
+test/CORAL/32584_CO_bfammn16.wav;ca3c8da34ad898122f55b2d133b35c0a1a6dcc738f7407203b26d0d4ac4f4caa;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;0.854;1;3;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_287/63092_nurc_.wav;e1b3006c3fd2ec8f5435ea2f21987c07cd92fdee42c9c018004e1a7074f4355d;NURC-Recife;Recife;Spontaneous Speech;0.893;3;12;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/A1yGXAJx-x8-0006.wav;9a3f99dffda434c66969fddb0273ad3bbd42fc762ecc9279c2fb8ec129d7c89d;TEDx Talks;Misc.;Prepared Speech;8.0;17;74;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+1936908021614841599.wav;fc43000aa643da1c83bd8f6d7a1997a8fed13f3a6ae6ba6e222208378324920d;FLEURS;Não informado;Leitura;12.48;27;126;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/47963_sp_.wav;4d41f00ce0c15dabdb3ae0b323b92369a8ab34aa69da474cdd623d40732f41ee;SP2010;São Paulo (cap.);Spontaneous and Read Speech;1.015;2;8;1;0;2;1;0;1;7;0;2;1;0;1;7;0
+test/CORAL/29268_CO_bfammn15.wav;7f9a505d6ce515aba5d422d10027894883378e81244aa7a26f9d8f8aab430dc2;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;10.346;34;139;0;0;8;2;5;1;16;1;8;2;5;1;16;1
+test/NURC_RE/NURC_RE_DID/NURC_RE_DID_029/194988_nurc_.wav;fb794de0f911920df43ac37125cfe129139eefaad77ed908e4ebcbda35e1a76d;NURC-Recife;Recife;Spontaneous Speech;1.529;4;22;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/aXZ9Cb9ffE8-0110.wav;9a688052d32fff8045b85a580b32645f58c5d78ba3f7564ee9e91b7db41a7106;TEDx Talks;Misc.;Prepared Speech;5.56;16;65;0;0;2;1;1;0;3;0;2;1;1;0;3;0
+1938526546572555120.wav;bcbb8094a74bbc59cbe8a69a75995b83ab5bbc2274bc906bdb3a954a0c8353fd;FLEURS;Não informado;Leitura;8.7;17;96;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/46322_sp_.wav;6519a67cb1f0d7aa68934ddbb45b6baab814f14fb60bbf5c776039cac2405e8a;SP2010;São Paulo (cap.);Spontaneous and Read Speech;4.38;10;45;0;0;2;1;1;0;2;0;2;1;1;0;2;0
+test/CORAL/18835_CO_bfammn34.wav;fcdd4b728f48625d99b41709f093eaa5106e1e1b96f52ed8458a54ab867fdf2d;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;7.574;23;105;0;0;5;2;3;0;16;0;5;2;3;0;16;0
+test/NURC_RE/NURC_RE_DID/NURC_RE_DID_029/195021_nurc_.wav;234fb4292164142656d7c85b1b3343069ea348b012b9a05a4bcb832ecb4309e6;NURC-Recife;Recife;Spontaneous Speech;0.898;3;12;1;0;1;1;0;0;5;0;1;1;0;0;5;0
+test/Ted_part1/aXZ9Cb9ffE8-0114.wav;71bc6fb3d3d267d8e2ca9d0349039c569cc5a5370bca8d34186f253184be1c73;TEDx Talks;Misc.;Prepared Speech;5.48;13;69;0;0;3;2;1;0;11;1;3;2;1;0;11;1
+1968903961664591737.wav;2aa92cf17a456196f9432b54b145b339895ba96368cdb25691104b38922bfb1d;FLEURS;Não informado;Leitura;9.72;16;63;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/46471_sp_.wav;7eb4485d8bc4ff203be801d5099dd43781c795ed6292449ea00ea39d7569c7b7;SP2010;São Paulo (cap.);Spontaneous and Read Speech;0.621;1;6;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/CORAL/31529_CO_bfammn24.wav;77f618e784d3ff7d885833f6570176ba60b500e7786e70df566b49f945c8f4ee;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;1.87;4;13;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_287/62229_nurc_.wav;7e42ca2e51a885960e44861a0895056d4c925a09d275672da57a549f9b625e96;NURC-Recife;Recife;Spontaneous Speech;1.752;4;26;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/a4ZFKFLLORE-0125.wav;f8b50f56a50e84ef4c588324bfeb03458d5a05510b13a78f0ea941ba26c92271;TEDx Talks;Misc.;Prepared Speech;7.28;15;63;0;0;2;0;2;0;4;0;2;0;2;0;4;0
+1999138680953342464.wav;88db5f0cd0425480eb22db52a65793f0cc6ee6a066aece4f64d438d5393fd65b;FLEURS;Não informado;Leitura;13.8;26;136;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/45751_sp_.wav;f9e1935931f29e7cc2d40e0d75785c307a50384db4a008ab7d56506bc7ceeb03;SP2010;São Paulo (cap.);Spontaneous and Read Speech;3.11;5;24;0;0;2;1;1;0;3;0;2;1;1;0;3;0
+test/CORAL/31620_CO_bfammn29.wav;3622f024a639b3eed9f5a61390935bdccdbd7adb71babd0fa2c029f2fbf39263;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;2.37;8;32;1;0;9;7;0;2;19;1;9;7;0;2;19;1
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_215/128048_nurc_.wav;1742e7b0ad234b624a7e6ae0c9d1bc70761581d1dad42ca7c5f6ecd6cd0a7bb6;NURC-Recife;Recife;Spontaneous Speech;1.493;5;17;1;0;4;1;1;2;6;0;4;1;1;2;6;0
+test/Ted_part1/aXZ9Cb9ffE8-0095.wav;f8f3052ade7fb824ac12493ebb0069b37b8ae1660472138957f7b53a82630666;TEDx Talks;Misc.;Prepared Speech;17.44;26;87;0;0;7;1;5;1;18;1;7;1;5;1;18;1
+2037483380990361523.wav;b307ee404392da569b0ead74f3a694f075f3c0e7cf9ec6d62287220ae7df0db3;FLEURS;Não informado;Leitura;7.44;11;67;0;0;2;2;0;0;2;0;2;2;0;0;2;0
+test/sp/43090_sp_.wav;5e4564df961ca2fad365519d99f710c283982ec41ecb24125d7fb16a900328a7;SP2010;São Paulo (cap.);Spontaneous and Read Speech;3.2;6;25;1;1;1;1;0;0;2;0;0;0;0;0;0;0
+test/CORAL/24025_CO_bfammn09.wav;dc7339a6d698ce3831749cdda2e679dc4f0c7c3326a5faffdbbbb3bc577f12d6;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;2.935;6;33;1;0;3;2;0;1;4;0;3;2;0;1;4;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_215/127368_nurc_.wav;0ada2ff12e2b9d9cd303bad604368b8a14adc27f053121db6b2044a430a0cb78;NURC-Recife;Recife;Spontaneous Speech;1.167;4;14;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/a8gyl6MPHsI-0059.wav;fcb6193a4e44253a995ab4e367c2c8c071d103e18dc322b4ed8fdba366cb6923;TEDx Talks;Misc.;Prepared Speech;7.96;19;121;0;0;6;2;1;3;5;0;6;2;1;3;5;0
+2050210230879459354.wav;ce2ac41605bb1b396282aba987cb08052757edda66978d8f973ff191f3cd516e;FLEURS;Não informado;Leitura;16.02;25;126;0;0;1;1;0;0;1;0;1;1;0;0;1;0
+test/sp/45896_sp_.wav;2a7274718ffc97d3cd656e7c67a09aa795d76c211123e974109b0eb13689635f;SP2010;São Paulo (cap.);Spontaneous and Read Speech;4.225;13;64;1;0;1;0;1;0;2;0;1;0;1;0;2;0
+test/CORAL/25916_CO_bfammn27.wav;11b271e8f9c7ed1b5a71320add1a7a71639c5b73ae4340e0f034dab8e6afdf03;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;5.914;16;73;0;0;5;1;3;1;17;0;5;1;3;1;17;0
+test/NURC_RE/NURC_RE_EF/NURC_RE_EF_332/142874_nurc_.wav;4b12a33f25cd382511e487fce52ff75ba0b40439d1f1fda4628f09db073aab1f;NURC-Recife;Recife;Prepared Speech;1.436;2;10;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/aai3QcbLetk-0016.wav;58092733c2c91641480ffddf132e760c5c9580d83f9f6c440bce5148487ddacc;TEDx Talks;Misc.;Prepared Speech;17.52;64;266;0;0;4;0;3;1;9;0;4;0;3;1;9;0
+2057755476196604662.wav;f40cb911b4db4c35bc0680b87cc718851d53e7238083e59d568384754a60d12b;FLEURS;Não informado;Leitura;13.2;18;91;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/43324_sp_.wav;388aa39d4aca0a6662afa2595960ff3ce78d4ca3256939d9257279243f9f76b5;SP2010;São Paulo (cap.);Spontaneous and Read Speech;2.72;5;21;1;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/CORAL/31657_CO_bfammn29.wav;a83f5b7f4dfb223ad42a0b9dfbc91b32402f4c1a882f949a7d3951f2b636617a;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;1.621;6;18;1;0;1;0;1;0;2;0;1;0;1;0;2;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_287/61757_nurc_.wav;bd788dea8c2a054be85a92e69965a72fa057b173ea9756d3dfdf3ed177233a3c;NURC-Recife;Recife;Spontaneous Speech;1.372;4;15;1;0;3;2;1;0;4;0;3;2;1;0;4;0
+test/Ted_part1/A1yGXAJx-x8-0057.wav;94752bcbbd9eae1427a130f9512d499ecd7fd14b2bb05fc8fe33438329aa1bdc;TEDx Talks;Misc.;Prepared Speech;8.12;21;91;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+2079552337536409944.wav;fcd670eba6868e17946b1d52483cf2db1a496fb61b05dcd0b675a2e6206fc57b;FLEURS;Não informado;Leitura;11.04;21;94;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/45040_sp_.wav;6797d340dd8766be0d2a5e16627160f590ced4e03b989a3f6c12ed433dc95f82;SP2010;São Paulo (cap.);Spontaneous and Read Speech;2.055;7;33;1;1;4;1;3;0;15;0;2;0;2;0;8;0
+test/CORAL/23961_CO_bfammn09.wav;4c2b367a50b1c6927eff8ffedaf49026e909858ebe40d961176360f1ab725963;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;2.089;2;7;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_215/126520_nurc_.wav;eb3b8beecaa31c7ebf03524bb1fe1af112b0adc668039d70aebd97795e5ac6d8;NURC-Recife;Recife;Spontaneous Speech;1.522;7;22;1;0;6;6;0;0;10;0;6;6;0;0;10;0
+test/Ted_part1/a8gyl6MPHsI-0009.wav;7356386a783a8d453af4eb7a48d3f8c1ebaec17420433bd8f723c4440173308f;TEDx Talks;Misc.;Prepared Speech;6.96;17;90;0;0;3;1;2;0;4;0;3;1;2;0;4;0
+2127944722639701897.wav;b48519fe46c712193e59d2542b8c222239bbb25dd4da7c4b11bca5a28d0c3abf;FLEURS;Não informado;Leitura;11.16;24;113;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/45396_sp_.wav;d90421595fb1afeea24ef7216c1527970eeca018680cab73f173ea3c12494e93;SP2010;São Paulo (cap.);Spontaneous and Read Speech;3.87;13;51;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/CORAL/25910_CO_bfammn27.wav;619db93efeb7dfd99ea15bc509f2eadd745e9a62fe4921d0299c43fcf2fd06b5;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;0.748;4;11;1;0;4;2;2;0;10;0;4;2;2;0;10;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_215/127307_nurc_.wav;6c53451aaa283b291b2c7f73d8c1d83a9073b23145787cf18919f04e0c41c636;NURC-Recife;Recife;Spontaneous Speech;1.948;3;14;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/Ab5xNf5VoEc-0063.wav;91067f1d72071cee4ff91d7fdc4b043f22df72f7542cfc00fdce9232acb68ad7;TEDx Talks;Misc.;Prepared Speech;6.76;17;69;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+2144560626030618226.wav;4624a37f8b27c47e7dd877a7b77568cfce6278f9f7a7845d1bc63ae03ef67b8a;FLEURS;Não informado;Leitura;15.06;32;164;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/45027_sp_.wav;a7c306b89cf651621c21ebef8b72173ba1f1ffb3190a25c8fce3ea2621e927a0;SP2010;São Paulo (cap.);Spontaneous and Read Speech;2.658;9;42;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/CORAL/33629_CO_bfammn32.wav;fc478f2ce78a722ef9943f823f228662a788991ccb4b731eb76ca41ebaabcaa7;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;7.411;26;91;0;0;8;5;3;0;15;1;8;5;3;0;15;1
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_215/127141_nurc_.wav;60b49d996742d8a2e00ca1685d001fc45d9772a75f9fc99f6ad352e76df84f22;NURC-Recife;Recife;Spontaneous Speech;1.85;4;27;1;0;2;1;0;1;1;0;2;1;0;1;1;0
+test/Ted_part1/A1yGXAJx-x8-0071.wav;0de069b9d6279f12983f3ead89de75af4a9e70f027c286f41739617360a656d3;TEDx Talks;Misc.;Prepared Speech;5.76;16;60;0;0;1;0;1;0;3;0;1;0;1;0;3;0
+218056209785285190.wav;755339594cb409ef61c6dc325bd83e2f6585f012e13d5d39ac9ff638943def25;FLEURS;Não informado;Leitura;11.1;25;105;0;0;2;1;0;1;11;0;2;1;0;1;11;0
+test/sp/45761_sp_.wav;bd7f504a34f07708df0904347b9f697c52d9b06260d50c6b7d0db06d6ed0dae6;SP2010;São Paulo (cap.);Spontaneous and Read Speech;0.6;1;4;1;0;1;1;0;0;7;0;1;1;0;0;7;0
+test/CORAL/24341_CO_bfammn18.wav;b32acd9c8514828d6c55b1595ea5de6a56e4e39eb0e7b9ae2d24e20b4b7735d4;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;5.859;19;75;0;0;2;1;0;1;3;0;2;1;0;1;3;0
+test/NURC_RE/NURC_RE_D2/NURC_RE_D2_287/62464_nurc_.wav;c516b2bd0bc65a230a0ecfb239626bb08abdea05b57b10c15708c916adbd15c2;NURC-Recife;Recife;Spontaneous Speech;1.167;4;15;1;0;1;0;1;0;3;0;1;0;1;0;3;0
+test/Ted_part1/aXZ9Cb9ffE8-0006.wav;6a75b47ea4d262c50e5b232d0fae6b8a441effbbc1c9148c5988412021a781fb;TEDx Talks;Misc.;Prepared Speech;5.96;16;68;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+2186718234855157503.wav;cf2c2b7054ae0478628a0a2da1cf449fa44e85b121d951093d691162d85da833;FLEURS;Não informado;Leitura;14.1;30;130;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/sp/46287_sp_.wav;324f964ff3548cec6e619a5b2078d080c62ed54be9171e61f18b926fb537250f;SP2010;São Paulo (cap.);Spontaneous and Read Speech;2.49;11;59;1;0;1;1;0;0;3;0;1;1;0;0;3;0
+test/CORAL/18857_CO_bfammn34.wav;cf77e3607288aef934c92edd52489540d5da1f37fbb0674c8d295f8a2a629264;C-ORAL-BRASIL I;Minas Gerais;Spontaneous Speech;1.303;7;20;0;0;1;0;1;0;1;0;1;0;1;0;1;0
+test/NURC_RE/NURC_RE_EF/NURC_RE_EF_271/140953_nurc_.wav;272b8fe8c17ae9bc5d9fc9129d2156ea1de6c7db0a12be5b827dc996a5c2f4ea;NURC-Recife;Recife;Prepared Speech;1.973;7;25;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+test/Ted_part1/A1yGXAJx-x8-0074.wav;4878dc4970ed51dde48c8f19e68a351475701e1842a49415c30a80b27176128b;TEDx Talks;Misc.;Prepared Speech;7.24;16;69;0;0;1;0;1;0;1;0;1;0;1;0;1;0
+2222731408978159510.wav;8cd9765b31c47e8e8ee1679ed4c88cb1615af25f41091eb24be2de7ad0614f61;FLEURS;Não informado;Leitura;19.32;39;169;0;0;6;4;0;2;7;1;6;4;0;2;7;1
